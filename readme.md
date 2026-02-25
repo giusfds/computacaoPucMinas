@@ -16,7 +16,7 @@ Curriculo de materias de Ciência da Computação Puc Minas
 | 2   | [`Algoritmos e Estruturas de Dados II`](https://github.com/giusfds/AEDS-II)                                                       | Algoritmos e Estruturas de Dados I                 | `AEDs2` | ✔     |
 | 2   | [`Arquitetura de Computadores I`](https://github.com/giusfds/ACI)                                                                 | Algoritmos e Estruturas de Dados I                 | `AC1`   | ✔     |
 | 2   | Cultura Religiosa: Fenômeno Religioso                                                                                             | ---                                                | CR:FR   | ✔     |
-| 2   | Engenharia de Software I                                                                                                          | Algoritmos e Estruturas de Dados II (CO)           | ES1     | 📍    |
+| 2   | Engenharia de Software I                                                                                                          | Algoritmos e Estruturas de Dados II (CO)           | ES1     | ❌    |
 | 2   | [Optativa I](https://github.com/giusfds/Computacao-PucMinas/tree/main/2°_Periodo/Sistemas_Inteligentes)                           | ---                                                | O1      | ✔     |
 | 2   | [Trab. Interdisciplinar II: Back-end](https://github.com/giusfds/TI-II)                                                           | Algoritmos e Estruturas de Dados II (CO), ES1 (CO) | TI2     | ✔     |
 | 3   | [`Algoritmos e Estruturas de Dados III`](https://github.com/giusfds/AEDS-III)                                                     | Algoritmos e Estruturas de Dados II, TI2           | `AEDs3` | ✔     |
@@ -49,7 +49,7 @@ Curriculo de materias de Ciência da Computação Puc Minas
 | 7   | Compiladores                                                                                                                      | FTC, AC II                                         | COMP    | ❌    |
 | 7   | Computação Gráfica                                                                                                                | AEDs II, GAAL                                      | CG      | ❌    |
 | 7   | Filosofia: Antropologia e Ética                                                                                                   | ---                                                | F:AE    | ❌    |
-| 7   | Redes de Computadores II                                                                                                          | R1                                                 | R2      | ❌    |
+| 7   | Redes de Computadores II                                                                                                          | R1                                                 | R2      | 📍    |
 | 7   | Tópicos em Computação I                                                                                                           | PAA                                                | TC1     | ❌    |
 | 7   | Tópicos em Computação II                                                                                                          | PAA                                                | TC2     | ❌    |
 | 7   | `Trabalho de Conclusão de Curso I`                                                                                                | PAA                                                | `TCC1`  | ❌    |
