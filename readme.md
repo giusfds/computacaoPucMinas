@@ -67,5 +67,5 @@ Curriculo de materias de Ciência da Computação Puc Minas
 > - ✔  : Feito
 > - 📍 : Em andamento
 > - ❌ : Não feito
-> - Feitas:      **36 materias**
-> - Falta fazer: **12 materias**
+> - Feitas:      **37 materias**
+> - Falta fazer: **9 materias**
